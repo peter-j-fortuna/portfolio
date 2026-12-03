@@ -146,3 +146,22 @@ h1, h2, h3, h4, h5, h6 {
     background-clip: text;
 }
 
+
+/* More about me: plain headings, readable links */
+#more-about-me .card-title {
+    text-decoration: none;
+    cursor: default;
+}
+#more-about-me .card-title:hover {
+    color: var(--secondary-muted-color);
+}
+#more-about-me ul a {
+    color: inherit;
+    text-decoration: underline;
+}
+#more-about-me ul a:hover {
+    color: var(--accent-muted-color);
+}
+#more-about-me .card {
+    margin-bottom: 1rem;
+}
