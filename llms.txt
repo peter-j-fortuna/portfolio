@@ -1,0 +1,23 @@
+# Peter Fortuna
+
+> Full-stack software engineer at Corporate Traditions (corporate gifting products), previously a software engineer at Paramount+ and DriveWealth. Builds with Ruby on Rails, JavaScript, React, Python, SQL and AWS, and enjoys building AI-powered products with tools like Claude Code and GitHub Copilot.
+
+Peter thrives where developers have a strong sense of ownership, and likes working closely with customers to build products they love. AWS Certified Solutions Architect. Contact: the Email link on any page · LinkedIn: https://www.linkedin.com/in/peter-fortuna/ · GitHub: https://github.com/peter-j-fortuna
+
+## Projects
+
+- [Life Admin](https://peter-j-fortuna.github.io/portfolio-site/life-admin.html) (Oct–Dec 2026): a suite of integrated apps for notes, a gamified habits dashboard and family planning, with an hourly sync agent and a morning routine. Built with Claude Code in JavaScript and HTML.
+- [Flashcard Translate](https://peter-j-fortuna.github.io/portfolio-site/flashcard-translate.html) (Feb 2026): a React Native app that turns Google Translate history into flashcards and multiple choice exercises.
+- [Language Learning Game](https://peter-j-fortuna.github.io/portfolio-site/language-game.html) (Nov 2024): a React Native (Expo) and TypeScript app built for generative AI, with tens of thousands of AI generated sentence and image pairs in five languages.
+- [Mad Libs Generator](https://peter-j-fortuna.github.io/portfolio-site/mad-libs.html) (Oct–Nov 2024): AI illustrated mad libs stories (ChatGPT text, Flux images) on a serverless AWS stack (Lambda, S3, DynamoDB) with a React front end.
+
+## Engineering background
+
+- Read Designing Data-Intensive Applications (Kleppmann), and Clean Code, Clean Architecture and Clean Agile (Robert C. Martin)
+- AWS Certified Solutions Architect
+- Bug fix merged into the open-source Ruby Money gem: https://github.com/RubyMoney/money
+- 160+ LeetCode problems solved by hand, without AI (2023–2025): https://github.com/peter-j-fortuna/competitive-programming
+
+## Optional
+
+- [Home page](https://peter-j-fortuna.github.io/portfolio-site/): bio, projects, podcasts and the charities he gives to
